@@ -1,0 +1,28 @@
+# Variables de entorno privadas
+.env
+.env.*
+
+# Conservar el archivo de ejemplo
+!.env.example
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Archivos de Jupyter
+.ipynb_checkpoints/
+
+# Bases de datos locales
+*.db
+*.sqlite
+*.sqlite3
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
