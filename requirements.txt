@@ -1,1 +1,7 @@
-
+requests
+polars
+duckdb
+sqlalchemy>=2.0
+scikit-learn
+pandas
+python-dotenv
