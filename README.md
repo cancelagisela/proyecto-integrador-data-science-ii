@@ -171,3 +171,5 @@ El flujo principal se ejecutó en Google Colab, verificando:
 - Persistencia y consulta de 7.032 registros en SQLite.
 - Entrenamiento con GridSearchCV.
 - Evaluación y generación de archivos de salida.
+
+El procedimiento principal de instalación y ejecución fue validado en un cuaderno nuevo de Google Colab, clonando el repositorio desde GitHub, instalando las dependencias mediante `requirements.txt` y ejecutando `python run_pipeline.py`. El pipeline finalizó correctamente.
