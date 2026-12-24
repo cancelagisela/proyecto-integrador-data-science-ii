@@ -147,6 +147,21 @@ La URL predeterminada se documenta en `.env.example` y puede configurarse median
 
 **Limitación:** esta ingesta desde API es una demostración independiente. El modelo de Churn se entrena con el dataset CSV de Telco Customer Churn, no con los registros obtenidos de JSONPlaceholder.
 
+## Alcance de la integración y limitaciones
+
+El proyecto incluye dos componentes de ingesta:
+
+1. Una ingesta desde la API pública JSONPlaceholder, implementada en `src/ingesta.py`, que extrae y almacena datos de usuarios en formato JSON.
+
+2. Una carga del dataset Telco Customer Churn, implementada en `src/ingesta_churn.py`, que proporciona los datos utilizados por el pipeline principal de Machine Learning.
+
+El pipeline de Churn integra el procesamiento con Polars y DuckDB, la persistencia en SQLite mediante SQLAlchemy 2.0 y el entrenamiento de un modelo de regresión logística optimizado con GridSearchCV.
+
+Ambos componentes de ingesta fueron probados en Google Colab. Sin embargo, la salida de la API JSONPlaceholder no alimenta actualmente el modelo de Churn, debido a que los conjuntos de datos tienen estructuras y objetivos diferentes.
+
+Como mejora futura, se plantea incorporar una API que proporcione datos compatibles con el problema de predicción de abandono, permitiendo integrar todas las etapas en un único flujo automatizado.
+
+
 ## Validación realizada
 
 El flujo principal se ejecutó en Google Colab, verificando:
